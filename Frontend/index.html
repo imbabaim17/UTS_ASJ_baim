@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>Absensi Siswa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+SMKN 22 JAKARTA
+</header>
+
+
+<div class="container">
+
+<div class="top-section">
+
+<div class="stats">
+
+<div class="card">
+<h1 id="totalSiswa">0</h1>
+<p>Total Siswa</p>
+</div>
+
+<div class="card">
+<h1 id="totalHadir">0</h1>
+<p>Hadir</p>
+</div>
+
+<div class="card">
+<h1 id="totalIzin">0</h1>
+<p>Izin</p>
+</div>
+
+<div class="card">
+<h1 id="totalSakit">0</h1>
+<p>Sakit</p>
+</div>
+
+</div>
+
+<h2 class="title">Laman Daftar Hadir Siswa</h2>
+
+</div>
+
+
+
+<div class="card-form">
+
+<h3>Form Absensi</h3>
+
+<form id="formSiswa">
+
+<input type="text" id="nama" placeholder="Nama siswa" required>
+
+<input type="email" id="email" placeholder="Email siswa" required>
+
+<select id="status">
+
+<option value="Hadir">Hadir</option>
+<option value="Izin">Izin</option>
+<option value="Sakit">Sakit</option>
+
+</select>
+
+<input type="file" id="foto">
+
+<img id="preview">
+
+<button type="submit">Simpan</button>
+
+</form>
+
+</div>
+
+
+
+<div class="card-table">
+
+<h3>Daftar Siswa</h3>
+
+<table>
+
+<thead>
+
+<tr>
+<th>No</th>
+<th>Foto</th>
+<th>Nama</th>
+<th>Email</th>
+<th>Status</th>
+<th>Aksi</th>
+</tr>
+
+</thead>
+
+<tbody id="dataSiswa"></tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
